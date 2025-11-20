@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dongfeng Cuba</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div id="login-screen" class="screen">
+    <h1 class="logo">Dongfeng Cuba</h1>
+    <p class="sub">Accesorios y piezas de Dongfeng</p>
+
+    <input id="name" type="text" placeholder="Tu nombre">
+    <input id="phone" type="text" placeholder="Tu número de teléfono">
+    <button class="btn-primary" onclick="saveUser()">Entrar</button>
+  </div>
+
+  <div id="home-screen" class="screen hidden">
+    <header>
+      <h2>Piezas Dongfeng</h2>
+      <button id="cart-btn" onclick="openCart()">🛒</button>
+    </header>
+
+    <input id="search" type="text" placeholder="Buscar piezas, ejemplo: 'faros dongfeng'">
+    <button class="btn-primary" onclick="searchTaobao()">Buscar</button>
+    <div id="results"></div>
+  </div>
+
+  <div id="cart-screen" class="screen hidden">
+    <header>
+      <h2>Mi Encargo</h2>
+      <button onclick="closeCart()">✖</button>
+    </header>
+
+    <div id="cart-items"></div>
+
+    <button id="send-whatsapp" class="btn-primary" onclick="sendWhatsApp()">Encargos</button>
+    <div class="mini-logo">
+      <img src="logo-osmarel-dongfeng.png" alt="Osmarel Dongfeng">
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
